@@ -1,3 +1,6 @@
+<!-- cold-fold-pointer -->
+> **Part of the Cold Fold framework.** The current home of the Cold Fold framework and its engine is **[Phoenix-2.0-Apex-Edition](https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition)**. This repository is kept as related work by James Paul Stanley Jr. ([ORCID 0000-0003-1898-6907](https://orcid.org/0000-0003-1898-6907)).
+
 # TOE - Theory of Everything: Stellar Evolution Simulation
 
 [![TOE Stellar Evolution](https://github.com/Hydrogenesi/TOE/actions/workflows/blank.yml/badge.svg)](https://github.com/Hydrogenesi/TOE/actions/workflows/blank.yml)
@@ -367,3 +370,7 @@ Stellar Masses	M_values = [1e30, 5e30, 1e31]
 Docstring Assistance	Gravitational constant, Speed of light, Radiation constant
 
 </details>
+
+---
+
+Copyright © 2024–2026 James Paul Stanley Jr.
